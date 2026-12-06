@@ -36,4 +36,4 @@ Arreglo ordenado:
 ```
 
 ## 5. Desarrollador
-**By:** Xavier Adair Gutierrez Rivera
+**By:** Luis Antonio Zárate Romero
